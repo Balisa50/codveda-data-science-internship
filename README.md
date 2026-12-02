@@ -31,9 +31,9 @@
 ## Key Results
 
 - **Regression:** Random Forest achieved R² = 0.88 on house price prediction
-- **Classification:** Random Forest hit ~95% accuracy on churn prediction; ROC-AUC > 0.96
+- **Classification:** Random Forest reached about 95% accuracy on churn prediction (ROC-AUC above 0.96)
 - **NLP:** Logistic Regression outperformed Naive Bayes on sentiment classification
-- **Neural Network:** Feed-forward network achieved **95% test accuracy** on churn prediction
+- **Neural Network:** a feed-forward network reached 95% test accuracy on churn prediction
 
 ---
 
